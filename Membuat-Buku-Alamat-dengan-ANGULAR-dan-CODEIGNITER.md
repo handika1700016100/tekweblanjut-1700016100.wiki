@@ -1,12 +1,12 @@
 **Assalammualaikum wr wb...**
 
-
+* =========================================
 Apa saja yang di butuhkan dan kita lakukan?
-* -Instalasi Angular (NodeJS).
-* -Memasang Template.
-* -Instalasi Codeigniter.
-* -Membuat DataBase Server.
-
+* Instalasi Angular (NodeJS).
+* Memasang Template.
+* Instalasi Codeigniter.
+* Membuat DataBase Server.
+* ==========================================
 
 
 1. langkah pertama Instalasi Angular terlebih dahulu caranya ketik **ng new buku-alamat** pada command line (cmd) NodeJs jika menggunakan Windows seperti berikut lalu nanti ketik **Y**.
