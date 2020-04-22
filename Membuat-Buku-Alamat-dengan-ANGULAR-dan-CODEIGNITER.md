@@ -40,7 +40,24 @@ Caranya **cd buku-alamat** setelah itu masuk ke server dengan cara **ng serve** 
 
 ![image](https://user-images.githubusercontent.com/62321356/79975181-c57d4880-84c4-11ea-8604-7fa25f27c067.png)
 
-6.
+6. Selanjutnya Memasang Template, pada kesempatan ini kita dapat menggabungkan sistem Angular dengan beberapa framework user interface. Cara memasangnya dengan perintah :
+
+![image](https://user-images.githubusercontent.com/62321356/79976088-49840000-84c6-11ea-818c-7baba2372af3.png)
+
+Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah dibuat. Jika server sebelumnya masih berjalan, tekan Ctrl+C untuk menghentikan server Angular yang berjalan.
+
+
+7. Lalu akan muncul pilihan tema dan pilihlah sesuai selera kemudian klik enter > pilih Yes > kemudian pilih Yes lagi
+
+![image](https://user-images.githubusercontent.com/62321356/79976412-c1eac100-84c6-11ea-8e58-457ab90f8075.png)
+
+8. Selanjutnya mengedit Template yang sudah kita download tadi caranya: 
+- kita buka file app.module.ts dan import material desain seperti pada program di bawah ini.
+
+![image](https://user-images.githubusercontent.com/62321356/79976794-666d0300-84c7-11ea-836d-65b26389f693.png)
+
+- Pada file app.component.html , ketikkan perintah seperti gambar di bawah ini.
+
 
 
 
