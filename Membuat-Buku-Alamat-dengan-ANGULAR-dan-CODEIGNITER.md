@@ -173,9 +173,15 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/80010036-0771b300-84f4-11ea-8f32-a47edd1b5d8b.png)
 
--
+- Selanjutnya membuat **fungsi** pada **api.service.ts**. caranya sebagai berikut.
 
+![image](https://user-images.githubusercontent.com/62321356/80010330-79e29300-84f4-11ea-8729-9d1fbbc79ae9.png)
 
+- Setelah itu, memanggil** data pada server** melalui komponen **app.component.ts**. catanya sebagai berikut.
+
+![image](https://user-images.githubusercontent.com/62321356/80010555-c75f0000-84f4-11ea-88aa-d19ec1c61eac.png)
+
+- 
 
 
 
