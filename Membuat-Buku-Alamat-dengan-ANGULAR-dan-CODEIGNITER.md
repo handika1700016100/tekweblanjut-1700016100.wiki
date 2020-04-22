@@ -118,9 +118,23 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/79983490-0fb8f680-84d2-11ea-8a74-628241c04682.png)
 
+- Selanjutnya membuat Dialog detail alamat, komponen baru dengan menuliskan perintah berikut ini pada terminal.
+ Dengan cara : 
+
+![image](https://user-images.githubusercontent.com/62321356/79999508-2f5a1a00-84e6-11ea-8c17-a85127af5b99.png)
+
+- Tambahkan kode HTML berikut ini pada **detail-alamat.component.html**:
+ 
+![image](https://user-images.githubusercontent.com/62321356/80000072-df2f8780-84e6-11ea-9a1f-bbbc6160a1c2.png)
+
+- Tambahkan komponen **DetailAlamatComponent** pada EntryComponents dalam file **app.module.ts**, lalu tambahkan juga komponen **DetailAlamatComponent** pada **app.component.ts** dan buat juga fungsi untuk membuka dialognya.
+
+![image](https://user-images.githubusercontent.com/62321356/80000844-dab79e80-84e7-11ea-9ee4-78d288bb1ca8.png)
 
 
+- Panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
 
+![image](https://user-images.githubusercontent.com/62321356/80001108-32560a00-84e8-11ea-978a-cd6237d6ad17.png)
 
 
 
