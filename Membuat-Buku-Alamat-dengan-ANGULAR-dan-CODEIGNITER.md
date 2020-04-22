@@ -156,7 +156,24 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/80008914-8a920980-84f2-11ea-95ad-4e0ab8569b15.png)
 
-- 
+- **Membuat Dialog Edit Data**, menggunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Setelah selesai download, maka Ekstrak dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi **rest-api**.
+
+![image](https://user-images.githubusercontent.com/62321356/80009255-0429f780-84f3-11ea-984f-09465cecd9f3.png)
+
+- Selanjutnya kita atur koneksi http angularnya pada **app.module.ts** seperti berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80009591-7d294f00-84f3-11ea-830f-bf81d7fd7a98.png)
+![image](https://user-images.githubusercontent.com/62321356/80009625-86b2b700-84f3-11ea-8241-340564ee82b0.png)
+
+- Berikutnya adalah membuat **api.service.ts** dengan menjalankan perintah berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80009852-d3968d80-84f3-11ea-93d7-c2938caf7b7d.png)
+
+- Tuliskan kode berikut ini pada file **api.service.ts**.
+
+![image](https://user-images.githubusercontent.com/62321356/80010036-0771b300-84f4-11ea-8f32-a47edd1b5d8b.png)
+
+-
 
 
 
