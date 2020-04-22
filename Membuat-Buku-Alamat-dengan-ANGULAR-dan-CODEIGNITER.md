@@ -238,14 +238,41 @@ http://localhost/rest-api/index.php/api/data dengan metode GET.
 
 ![image](https://user-images.githubusercontent.com/62321356/80012786-0c386600-84f8-11ea-9dc3-db56cd3f748b.png)
 
-- Buka file** tambah-alamat.component.ts**. Parameter data pada fungsi simpan() diperoleh dari tombol yang terdapat pada **tambah-alamat.component.html**. Parameter data tersebut merupakan objek yang berisi data-data formulir. 
+- Buka file ** tambah-alamat.component.ts** . Parameter data pada fungsi simpan() diperoleh dari tombol yang terdapat pada **tambah-alamat.component.html**. Parameter data tersebut merupakan objek yang berisi data-data formulir. 
  Ubahlah kodingannya hingga menjadi seperti gambar berikut.
 
 ![image](https://user-images.githubusercontent.com/62321356/80012969-56b9e280-84f8-11ea-8ae1-bcabb081833f.png)
 
+- Selanjutnya buka file **tambah-alamat.component.html** dan sesuaikan sehigga kode menjadi seperti berikut ini:
+
+![image](https://user-images.githubusercontent.com/62321356/80013206-bd3f0080-84f8-11ea-8e1e-ca388395bf58.png)
+
+- Tambahkan modul Form pada **app.module.ts**. Buka file tersebut dan sesuaikan kode dengan tambahan berikut: 
+
+![image](https://user-images.githubusercontent.com/62321356/80013360-f0818f80-84f8-11ea-81d1-8852e1759866.png)
 
 
- 
+- **Membuat List Daftar Alamat Otomatis Diperbarui** ,
+Selanjutnya membuat daftar alamat otomatis diperbarui caranya dengan buka file **app.component.ts** lalu tambahkan kodingan berikut. 
+
+![image](https://user-images.githubusercontent.com/62321356/80013476-258de200-84f9-11ea-913b-60515abf2dc2.png)
+
+- **Menampilkan Data** ,
+Selanjutnya menampilkan data dengan sesuaiakan button yang membuka dialog detail data pada file **app.component.html** .
+
+![image](https://user-images.githubusercontent.com/62321356/80013600-58d07100-84f9-11ea-968c-d84693cdf261.png)
+
+- Selanjutnya buka file **app.component.ts** dan beri kodingan berikut.
+
+![image](https://user-images.githubusercontent.com/62321356/80013709-874e4c00-84f9-11ea-9e12-0fc1fbf7af7d.png)
+
+- Buka file **detail-alamat.component.ts** dan beri kodingan seperti berikut ini.
+
+![image](https://user-images.githubusercontent.com/62321356/80013854-bbc20800-84f9-11ea-821a-ecad6950f618.png)
+
+- Selanjutnya buka file **detail-alamat.component.html** dan ubah kodingannya menjadi seperti berikut ini:
+
+![image](https://user-images.githubusercontent.com/62321356/80014094-05aaee00-84fa-11ea-9b80-e3ef0439238c.png)
 
 
 
