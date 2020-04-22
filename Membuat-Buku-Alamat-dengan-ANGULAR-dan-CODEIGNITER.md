@@ -136,8 +136,27 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/80001108-32560a00-84e8-11ea-978a-cd6237d6ad17.png)
 
+- **Membuat Dialog Konfirmasi Hapus Data**, serta membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. 
+
+![image](https://user-images.githubusercontent.com/62321356/80007843-08edac00-84f1-11ea-8166-2051979c8d3e.png)
+
+- Menambahkan **DialogKonfirmasiComponent** pada atribut entryComponents pada file **app.module.ts**.
+  Import komponen DialogKonfirmasiComponent pada **app.component.ts**
+
+![image](https://user-images.githubusercontent.com/62321356/80008230-a9dc6700-84f1-11ea-9380-fed7754d6f24.png)
+![image](https://user-images.githubusercontent.com/62321356/80008314-c9738f80-84f1-11ea-8715-b84e8e423251.png)
+![image](https://user-images.githubusercontent.com/62321356/80008391-e4460400-84f1-11ea-871d-65fd2aea50ea.png)
 
 
+- Beri kode HTML pada file **dialog-konfirmasi/dialog-konfirmasi.html**.
+
+![image](https://user-images.githubusercontent.com/62321356/80008603-2a9b6300-84f2-11ea-81fa-c6fd9cb40cac.png)
+
+- Menambahkan fungsi konfirmasi() pada **dialog-konfirmasi/dialog-konfirmasi.ts** untuk memberikan nilai true saat pengguna menekan tombol hapus.
+
+![image](https://user-images.githubusercontent.com/62321356/80008914-8a920980-84f2-11ea-95ad-4e0ab8569b15.png)
+
+- 
 
 
 
