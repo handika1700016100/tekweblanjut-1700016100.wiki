@@ -64,6 +64,36 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/79978492-36732f00-84ca-11ea-9f2e-f42ec93b45bc.png)
 
+- Tambahkan modul komponen Button pada **app.module.ts **
+
+![image](https://user-images.githubusercontent.com/62321356/79978800-aed9f000-84ca-11ea-8d89-3a3444d02952.png)
+
+- Selanjutnya Tambahkan button pada **app.component.html** didalam Toolbar.
+
+![image](https://user-images.githubusercontent.com/62321356/79979094-2ad43800-84cb-11ea-9ff4-039712bd9c45.png)
+
+- Selanjutnya membuat Card Daftar Alamat, caranya dengan  Memasukkan komponen Card, List, dan Icon kedalam **app.module.ts** seperti gambar berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/79979344-95857380-84cb-11ea-8425-450bbea53c2f.png) 
+
+- Selanjutnya desain card pada **app.component.html**. simpan gambar pada folder src/assets. Simpan dengan nama **avatar.png** agar gambar tersebut muncul sebagai avatar pada list yang dibuat.
+
+![image](https://user-images.githubusercontent.com/62321356/79980502-6a038880-84cd-11ea-8254-d69a4e8a76fc.png)
+
+- Selanjutnya membuat list menu, caranya dengan  memasukkan MatListModule kedalam **app.module.ts**.
+
+![image](https://user-images.githubusercontent.com/62321356/79981023-307f4d00-84ce-11ea-815b-f32507c59f73.png)
+
+- Selanjutnya kita tambahkan kode HTML pada file **app.component.html** yang sebelumnya sudah diberikan kode untuk menampilkan Card dan List. Tambahkan kode pada bagian berikut ini:
+
+![image](https://user-images.githubusercontent.com/62321356/79981388-cadf9080-84ce-11ea-922e-d23c0a1a8a5f.png)
+
+- Selanjutnya membuat Dialog penambahan Alamat, caranya Tambahkan modul MatDialog, MatFormField, dan MatInput pada **app.module.ts**
+
+![image](https://user-images.githubusercontent.com/62321356/79981599-23af2900-84cf-11ea-8c0f-056b1f5df2e9.png)
+
+-
+
 
 
 
