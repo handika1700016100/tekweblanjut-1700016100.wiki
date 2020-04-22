@@ -228,7 +228,20 @@ http://localhost/rest-api/index.php/api/data dengan metode GET.
 - Jika semua sudah benar maka tampilannya akan seperti berikut, tampilan ini mengambil data dari database yang tadi sudah 
  kita buat dilangkah sebelumnya.
 
+![y](https://user-images.githubusercontent.com/62321356/80012568-b4016400-84f7-11ea-863e-58068f44e5a0.png)
 
+
+- **Menambahkan Data Baru**, sekarang kita akan membuat dialog tambah data baru untuk menyimpan data ke database.
+   Caranya sebagai berikut :
+ 
+- Buka kembali file **api.service.ts** lalu ubah menjadi seperti gambar berikut . fungsi simpan(data) akan mengirimkan data ke server dengan metode POST.
+
+![image](https://user-images.githubusercontent.com/62321356/80012786-0c386600-84f8-11ea-9dc3-db56cd3f748b.png)
+
+- Buka file** tambah-alamat.component.ts**. Parameter data pada fungsi simpan() diperoleh dari tombol yang terdapat pada **tambah-alamat.component.html**. Parameter data tersebut merupakan objek yang berisi data-data formulir. 
+ Ubahlah kodingannya hingga menjadi seperti gambar berikut.
+
+![image](https://user-images.githubusercontent.com/62321356/80012969-56b9e280-84f8-11ea-8ae1-bcabb081833f.png)
 
 
 
