@@ -1,7 +1,7 @@
 **Assalammualaikum wr wb...**
 
 * =========================================
-Apa saja yang di butuhkan dan kita lakukan?
+* Apa saja yang di butuhkan dan kita lakukan?
 * Instalasi Angular (NodeJS).
 * Memasang Template.
 * Instalasi Codeigniter.
