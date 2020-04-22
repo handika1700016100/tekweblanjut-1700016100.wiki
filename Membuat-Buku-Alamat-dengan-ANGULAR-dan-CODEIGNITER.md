@@ -2,10 +2,10 @@
 
 
 Apa saja yang di butuhkan dan kita lakukan?
-1. Instalasi Angular (NodeJS)
-2. Memasang Template
-3. Instalasi Codeigniter
-4. Membuat DataBase Server.
+-Instalasi Angular (NodeJS).
+-Memasang Template.
+-Instalasi Codeigniter.
+-Membuat DataBase Server.
 
 
 
