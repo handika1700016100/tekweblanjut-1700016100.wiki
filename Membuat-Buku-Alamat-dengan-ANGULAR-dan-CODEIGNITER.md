@@ -52,11 +52,17 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 ![image](https://user-images.githubusercontent.com/62321356/79976412-c1eac100-84c6-11ea-8e58-457ab90f8075.png)
 
 8. Selanjutnya mengedit Template yang sudah kita download tadi caranya: 
-- kita buka file app.module.ts dan import material desain seperti pada program di bawah ini.
+- kita buka file **app.module.ts** dan import material desain seperti pada program di bawah ini.
 
 ![image](https://user-images.githubusercontent.com/62321356/79976794-666d0300-84c7-11ea-836d-65b26389f693.png)
 
-- Pada file app.component.html , ketikkan perintah seperti gambar di bawah ini.
+- Pada file **app.component.html** , ketikkan perintah seperti gambar di bawah ini.
+
+![image](https://user-images.githubusercontent.com/62321356/79977119-eb581c80-84c7-11ea-8dcc-8b20c79e85ca.png)
+
+- Selanjutnya membuat UI desingen catanya, Tambahkan CSS pada file **app.component.css** dengan kode berikut ini: 
+
+![image](https://user-images.githubusercontent.com/62321356/79978492-36732f00-84ca-11ea-9f2e-f42ec93b45bc.png)
 
 
 
