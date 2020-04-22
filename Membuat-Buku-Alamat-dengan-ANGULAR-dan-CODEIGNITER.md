@@ -290,6 +290,30 @@ Selanjutnya menampilkan data dengan sesuaiakan button yang membuka dialog detail
 
 ![image](https://user-images.githubusercontent.com/62321356/80014819-0c863080-84fb-11ea-95b4-a9822afc402c.png)
 
+- **Menghapus Data** , Membuat fungsi hapus data caranya 
+  Untuk membuat fungsi penghapusan data, kita perlu untuk menambahkan kodiingan pada app.component.ts. Pastikan perintah 
+  hapus pada tombol sudah dilengkapi dengan paramter id data
+
+![image](https://user-images.githubusercontent.com/62321356/80014993-4f480880-84fb-11ea-9da5-13e06d7de81e.png)
+
+
+- **Terahir Mendistribusikan Aplikasi ke Website** 
+Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. 
+Caranya dengan menuniskan perintah berikut ini:
+
+![image](https://user-images.githubusercontent.com/62321356/80015157-89190f00-84fb-11ea-9333-2ecff390ddfb.png)
+
+- **Perintah tersebut akan menciptakan folder dist pada proyek Angular**.
+Setelah itu maka akan jadi folder yang berisikan file file berikut ini, lalu pindah ke dalam file htdoc supaya biar di panggil dengan cara menuliskan perintah localhost/buku-alamatnya.
+
+![Untitled](https://user-images.githubusercontent.com/62321356/80015444-f0cf5a00-84fb-11ea-8496-5db8a24c1e77.png)
+
+
+SEKIAN DARI SAYA KURANG LEBIHNYA MOHON MAAF.....
+**WASSALAMMUALAIKUM WR WB.....**
+
+
+
 
 
 
