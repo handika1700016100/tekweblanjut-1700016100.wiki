@@ -92,9 +92,31 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/79981599-23af2900-84cf-11ea-8c0f-056b1f5df2e9.png)
 
--
+- Selanjutnya Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut.
+
+![image](https://user-images.githubusercontent.com/62321356/79981964-bc45a900-84cf-11ea-958c-a627c73582f2.png)
+
+- Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada **app.module.ts**. Kode baru tersebut adalah:
+
+![image](https://user-images.githubusercontent.com/62321356/79982300-4988fd80-84d0-11ea-94bc-8be65d285eb9.png)
+
+- Selanjutnya kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada **app.module.ts**. 
+
+![image](https://user-images.githubusercontent.com/62321356/79982510-a389c300-84d0-11ea-87fd-333be2997de9.png)
+
+- Selanjutnya kita buat dialog tambah alamatnya caranya dengan  menambahkan alamat baru. Pada file **tambah-alamat/tambah-alamat.component.html**
+
+![image](https://user-images.githubusercontent.com/62321356/79982696-eea3d600-84d0-11ea-9131-5ef5a150cdc0.png)
+![image](https://user-images.githubusercontent.com/62321356/79982926-37f42580-84d1-11ea-8c06-ac3330056409.png)
 
 
+- Selanjutnya berikan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**.
+
+![image](https://user-images.githubusercontent.com/62321356/79983085-77227680-84d1-11ea-91a9-f7445b0cda39.png)
+
+- Selanjutnya Tambahkan perintah (click)="tambahAlamat()" pada file **app.component.html**.
+
+![image](https://user-images.githubusercontent.com/62321356/79983490-0fb8f680-84d2-11ea-8a74-628241c04682.png)
 
 
 
