@@ -181,7 +181,80 @@ Pastikan terminal sudah masuk ke folder project Angular yang sebelumnya sudah di
 
 ![image](https://user-images.githubusercontent.com/62321356/80010555-c75f0000-84f4-11ea-88aa-d19ec1c61eac.png)
 
-- 
+- Service yang dipanggil pada fungsi tersebut adalah fungsi status() yang memanggil data dari server 
+   http://localhost/rest-api/index.php/api/status.
+  Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar 
+   berikut apabila sudah benar maka akan seperti berikut
+
+![image](https://user-images.githubusercontent.com/62321356/80010861-418f8480-84f5-11ea-9e25-1f869ec908a2.png)
+
+
+- **Menyediakan Data pada API**
+Langkah selanjutnya membuat database yang akan di tampilkan nanti yakni:
+
+Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat, dan table dengan nama alamat seperti gambar berikut, apabila sudah selesai maka insertkan script brikut INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (001, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+
+![image](https://user-images.githubusercontent.com/62321356/80011103-9206e200-84f5-11ea-85a8-8dfc3095c6c2.png)
+
+
+- Kita buka file pada **application/config/database.php** dan isikan buku_alamat pada atribut database.
+
+![image](https://user-images.githubusercontent.com/62321356/80011245-ced2d900-84f5-11ea-96cc-141a251a44a2.png)
+
+- Buka file application/controllers/Api.php, lalu masukkan script seperti d bawah ini, underscore (_) adalah metode transmisi data via HTTP. 
+
+Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url 
+http://localhost/rest-api/index.php/api/data dengan metode GET.
+
+![image](https://user-images.githubusercontent.com/62321356/80011442-13f70b00-84f6-11ea-897a-7307da686f37.png)
+
+
+- **Menampilkan Data pada Aplikasi Angular,** update file **api.service.ts** sehingga menjadi seperti kode berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80011637-56204c80-84f6-11ea-9de2-cfe65746c084.png)
+
+- Update file **app.component.ts**.
+
+![image](https://user-images.githubusercontent.com/62321356/80011766-81a33700-84f6-11ea-8b5b-83fc8e912dd2.png)
+
+- API Codeigniter sudah selanjutnya untuk memeriksa maka Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh tesedia dengan memeriksa Network pada Browser. Jika sukses tampilannya akan menjadi seperti ini:
+
+![image](https://user-images.githubusercontent.com/62321356/80011916-badba700-84f6-11ea-905e-8dec423bbcac.png)
+
+- Setelah itu update file **app.component.html** sehingga seperti pada kode berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80012061-f1192680-84f6-11ea-852c-0dc0563983c8.png)
+
+- Jika semua sudah benar maka tampilannya akan seperti berikut, tampilan ini mengambil data dari database yang tadi sudah 
+ kita buat dilangkah sebelumnya.
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
