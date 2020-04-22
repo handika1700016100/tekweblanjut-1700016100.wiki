@@ -274,7 +274,31 @@ Selanjutnya menampilkan data dengan sesuaiakan button yang membuka dialog detail
 
 ![image](https://user-images.githubusercontent.com/62321356/80014094-05aaee00-84fa-11ea-9b80-e3ef0439238c.png)
 
+- **Memperbarui Data** ,buka file **app.component.html** dan pastikan tombol **Edit Data** sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
 
+![image](https://user-images.githubusercontent.com/62321356/80014304-4d317a00-84fa-11ea-92b8-7e50ba3feaf4.png)
+
+- Habis itu ubah kode pada **app.component.ts** sehingga fungsi untuk menampilkan dialog formulir seperti gambar berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80014456-85d15380-84fa-11ea-97f7-ffa1b1c03ad3.png)
+
+- Setelah itu coba ubah file **tambah-alamat.component.ts** seperti gambar berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80014683-d5b01a80-84fa-11ea-9b60-39a6a3e234b6.png)
+
+- Ubah file **app.component.ts** untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Lakukan seperti gambar berikut:
+
+![image](https://user-images.githubusercontent.com/62321356/80014819-0c863080-84fb-11ea-95b4-a9822afc402c.png)
+
+
+
+
+
+
+
+ 
+
+ 
 
 
 
